@@ -28,6 +28,7 @@ jobs:
         with:
           name: windows
           path: dist/*.exe
+          retention-days: 1
 
   mac:
     runs-on: macos-latest
@@ -58,6 +59,7 @@ jobs:
         with:
           name: mac
           path: dist/*.zip
+          retention-days: 1
 
   release:
     needs: [windows, mac]
